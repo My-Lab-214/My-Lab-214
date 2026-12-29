@@ -10,7 +10,7 @@
 <p align="center"><img src="assets/roles.svg" width="360" alt="Software Engineer · Backend Developer · Cloud Engineer · Applied AI Builder" /></p>
 
 <p align="center">
-  <a href="https://my-lab-214.github.io/portfolio-v2/"><img src="assets/cta-portfolio.svg" width="126" alt="Open portfolio" /></a>
+  <a href="https://lokash.vercel.app"><img src="assets/cta-portfolio.svg" width="126" alt="Open portfolio" /></a>
   <a href="https://www.linkedin.com/in/lokash-sridhar-0a5b5b242/"><img src="assets/cta-linkedin.svg" width="126" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/My-Lab-214?tab=repositories"><img src="assets/cta-projects.svg" width="126" alt="Explore GitHub projects" /></a>
 </p>
@@ -116,4 +116,4 @@ Follow my [public contributions](https://github.com/My-Lab-214?tab=overview&from
 ---
 
 <p align="center"><strong>Interested in building scalable software, cloud-native solutions, and intelligent applications.</strong></p>
-<p align="center"><a href="https://my-lab-214.github.io/portfolio-v2/">Portfolio</a> · <a href="https://www.linkedin.com/in/lokash-sridhar-0a5b5b242/">LinkedIn</a> · <a href="https://github.com/My-Lab-214">GitHub</a></p>
+<p align="center"><a href="https://lokash.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/lokash-sridhar-0a5b5b242/">LinkedIn</a> · <a href="https://github.com/My-Lab-214">GitHub</a></p>
